@@ -1,0 +1,6 @@
+jhonnysouza@JhonnyAnthony:/mnt/c/Users/jhonn/Documents/projeto-docker$ docker logs 4cbbc0d23475
+
+> app-so@1.0.0 start
+> node server.js
+
+Servidor rodando na porta 3000

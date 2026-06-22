@@ -1,0 +1,3 @@
+jhonnysouza@JhonnyAnthony:/mnt/c/Users/jhonn/Documents/projeto-docker$ docker ps
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+4cbbc0d23475   projeto-docker-app   "docker-entrypoint.s…"   7 minutes ago   Up 7 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   app-node

@@ -1,0 +1,3 @@
+jhonnysouza@JhonnyAnthony:/mnt/c/Users/jhonn/Documents/projeto-docker$ docker stats --no-stream
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT   MEM %     NET I/O          BLOCK I/O    PIDS
+4cbbc0d23475   app-node   0.00%     28.96MiB / 128MiB   22.63%    338kB / 34.6kB   0B / 4.1kB   18
