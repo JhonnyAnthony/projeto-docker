@@ -1,0 +1,41 @@
+services:
+  app:
+    build: ./app
+    container_name: app-node
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      ALUNO: "Jhonny Anthony de Souza"
+
+    networks:
+      - rede-so
+
+    mem_limit: 128m
+
+    depends_on:
+      - mysql
+
+  mysql:
+    image: mysql:8.0
+
+    container_name: banco-mysql
+
+    environment:
+      MYSQL_ROOT_PASSWORD: s3nh4_mu1t0S3gur@d0b@nc0Mysql
+      MYSQL_DATABASE: trabalho_so
+
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+    networks:
+      - rede-so
+
+    mem_limit: 128m
+
+networks:
+  rede-so:
+
+volumes:
+  mysql_data:
